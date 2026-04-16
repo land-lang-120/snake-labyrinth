@@ -59,10 +59,10 @@ const SL_GRID_MIN_H  = 19;
 const SL_GRID_MAX_W  = 25;
 const SL_GRID_MAX_H  = 33;
 
-/* Snake mechanics */
-const SL_TICK_BASE   = 130;      /* ms per tick at level 1 */
-const SL_TICK_MIN    = 55;       /* fastest */
-const SL_TICK_STEP   = 5;        /* speed gain per level */
+/* Snake mechanics — tuned for comfortable human reaction time */
+const SL_TICK_BASE   = 200;      /* ms per tick at level 1 (5 moves/sec) */
+const SL_TICK_MIN    = 110;      /* fastest cap at high levels (~9 moves/sec) */
+const SL_TICK_STEP   = 6;        /* speed gain per level (gentle ramp) */
 
 /* Quest mode rules */
 const SL_QUEST = {
