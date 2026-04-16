@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0E1A"/>
+      <stop offset="1" stop-color="#05060A"/>
+    </linearGradient>
+    <filter id="glow-c" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow-m" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="192" height="192" rx="38" fill="url(#bg)"/>
+  <rect x="22" y="22" width="148" height="148" rx="24" fill="none" stroke="#00F0FF" stroke-width="3" opacity="0.8" filter="url(#glow-c)"/>
+  <rect x="32" y="32" width="128" height="128" rx="18" fill="none" stroke="#00F0FF" stroke-width="1" opacity="0.3"/>
+  <path d="M 48 48 L 48 92 L 78 92 L 78 60 L 114 60 L 114 92 L 144 92 L 144 48 M 48 108 L 78 108 L 78 144 L 114 144 L 114 108 L 144 108" stroke="#00F0FF" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round" filter="url(#glow-c)"/>
+  <path d="M 60 80 Q 60 68 72 68 Q 84 68 84 80 Q 84 92 96 92 Q 108 92 108 104 Q 108 116 120 116 Q 132 116 132 104" stroke="#FF2EB5" stroke-width="9" fill="none" stroke-linecap="round" filter="url(#glow-m)"/>
+  <circle cx="132" cy="104" r="7" fill="#FFFFFF"/>
+  <circle cx="132" cy="104" r="3" fill="#05060A"/>
+  <circle cx="60" cy="80" r="6" fill="#FFD93D" filter="url(#glow-m)"/>
+</svg>
